@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2027-01-02T17:31:10.177Z",
+  "sources": {
+    "google-trends-rss": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T17:25:21.582Z",
+      "lastFailureAt": null,
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 0
+    },
+    "google-news-product-watchlist": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T17:29:19.925Z",
+      "lastFailureAt": "2027-01-02T03:31:08.926Z",
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 3
+    },
+    "gdelt-product-news": {
+      "consecutiveFailures": 100,
+      "lastSuccessAt": null,
+      "lastFailureAt": "2027-01-02T17:29:46.465Z",
+      "pausedUntil": "2027-01-03T05:29:46.465Z",
+      "lastError": "HTTP 429：[URL]",
+      "recordsLastRun": 0
+    },
+    "approved-product-jsonld": {
+      "consecutiveFailures": 25,
+      "lastSuccessAt": "2026-12-18T17:01:55.641Z",
+      "lastFailureAt": "2027-01-02T17:29:48.431Z",
+      "pausedUntil": "2027-01-03T05:29:48.431Z",
+      "lastError": "HTTP 402：[URL]",
+      "recordsLastRun": 0
+    },
+    "us-cpsc-recalls": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T17:30:54.150Z",
+      "lastFailureAt": "2026-12-29T22:59:19.112Z",
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 113
+    },
+    "uk-opss-alerts": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T17:30:54.840Z",
+      "lastFailureAt": null,
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 50
+    },
+    "canada-consumer-product-recalls": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T17:30:54.996Z",
+      "lastFailureAt": null,
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 3
+    },
+    "australia-accc-recalls": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T17:30:56.252Z",
+      "lastFailureAt": null,
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 25
+    },
+    "new-zealand-product-recalls": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T17:31:09.536Z",
+      "lastFailureAt": null,
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 16
+    },
+    "ecb-reference-rates": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T17:31:10.177Z",
+      "lastFailureAt": null,
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 1
+    },
+    "eu-safety-gate-weekly": {
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2027-01-02T10:56:53.156Z",
+      "lastFailureAt": null,
+      "pausedUntil": null,
+      "lastError": null,
+      "recordsLastRun": 500
+    },
+    "common-crawl-approved-pages": {
+      "consecutiveFailures": 12,
+      "lastSuccessAt": "2026-12-26T14:24:42.884Z",
+      "lastFailureAt": "2027-01-02T17:30:53.594Z",
+      "pausedUntil": "2027-01-03T05:30:53.594Z",
+      "lastError": "网络请求失败（TIMEOUT）",
+      "recordsLastRun": 0
+    }
+  }
+}
